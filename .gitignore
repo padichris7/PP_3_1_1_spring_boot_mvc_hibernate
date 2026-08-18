@@ -1,0 +1,17 @@
+# Сборка
+target/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+logs/
